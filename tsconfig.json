@@ -1,0 +1,28 @@
+{
+    "compilerOptions": {
+      "target": "ES2022",
+      "module": "ESNext",
+      "moduleResolution": "Node",
+      "allowJs": true,
+      "checkJs": false,
+      "resolveJsonModule": true,
+      "esModuleInterop": true,
+      "allowSyntheticDefaultImports": true,
+      "allowImportingTsExtensions": true,
+      "types": [
+        "node",
+        "webdriverio/async",
+        "@wdio/mocha-framework",
+        "expect-webdriverio",
+        "@wdio/globals/types"
+      ],
+      "noEmit": true
+    },
+    "include": [
+      "test/**/*.ts",
+      "test/**/*.js",
+      "wdio.conf.ts",
+      "node_modules/expect-webdriverio"
+    ]
+  }
+  
